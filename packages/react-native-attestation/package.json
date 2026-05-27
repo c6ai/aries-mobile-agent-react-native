@@ -82,7 +82,7 @@
     "react-native": "*",
     "react-native-builder-bob": "^0.21.3",
     "release-it": "^15.0.0",
-    "turbo": "^1.10.7",
+    "turbo": "^2.9.15",
     "typescript": "^5.0.4"
   },
   "peerDependencies": {
